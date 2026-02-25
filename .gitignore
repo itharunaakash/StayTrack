@@ -1,0 +1,23 @@
+# Mac
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Java / Spring Boot / Maven
+Backend/target/
+Backend/!mvn/wrapper/maven-wrapper.jar
+Backend/*target/
+*.class
+*.log
+
+# Python / Diagram Generation
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+.npm

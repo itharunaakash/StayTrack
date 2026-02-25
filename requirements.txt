@@ -1,0 +1,5 @@
+# Dependencies used for rendering Mermaid flowcharts to high-resolution PNGs locally
+mkdocs-material==9.7.3
+mmdc==0.4.1
+mermaid-cli==0.1.3
+playwright==1.58.0
